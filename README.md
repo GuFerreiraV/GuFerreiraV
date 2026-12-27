@@ -1,4 +1,4 @@
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Inter&size=32&pause=1000&color=F7F7F7&center=true&width=435&lines=👋Hi%2C+I'm+Gustavo!;Welcome+to+my+profile;I'm+.NET+Developer.)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Inter&size=32&pause=1000&color=F7F7F7&center=true&width=435&lines=👋Hi%2C+I'm+Gustavo!;Welcome+to+my+profile;I'm+a+.NET+Developer.)](https://git.io/typing-svg)
 
 .NET developer focused on web applications, mobile applications, desktop software, and on-premise data persistence solutions. Currently, I dedicate my career to building robust apps and high-value prototypes for decision-making, API integration, and authentication flow optimization. I seek opportunities to lead technical deliverables in product teams and collaborate with engineering teams that value code quality.
 
@@ -16,19 +16,19 @@
 
 ## Stacks
 
-## Front-End
+### Front-End
 ![Skills](https://skills.syvixor.com/api/icons?perline=15&i=tailwindcss,reactjs,bootstrap)
 
-## Back-End 
+### Back-End 
 [![My Skills](https://skillicons.dev/icons?i=cs,dotnet)](https://skillicons.dev)
 
-## Databases
+### Databases
 ![Skill Icons](https://skills.syvixor.com/api/icons?i=mysql,sqlite&perline=12&radius=40)
 
-## Tools & Infra
+### Tools & Infra
 ![Skills](https://skills.syvixor.com/api/icons?perline=15&i=docker,bruno,git,claudecode,powershell)
 
-## Contact
+### Contact
 [![Email](https://skillicons.dev/icons?i=gmail&theme=light)](mailto:gustavoferreiravargens@gmail.com)
 [![Linkedin](https://skillicons.dev/icons?i=linkedin&theme=light)](https://www.linkedin.com/in/gustavoferreiravargens/)
 
@@ -56,5 +56,3 @@
   >
 </picture>
 <hr>
-
-> If you are a recruiter or technical lead and want to assess technical fit, review code, or discuss short-term roles/sprints, please send me a message on GitHub or an email with the subject "Opportunity — .NET Developer".
