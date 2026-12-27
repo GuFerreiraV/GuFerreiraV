@@ -8,6 +8,11 @@
   <img height=200 align="center" src="https://www.codewars.com/users/GuFerreiraV/badges/small" />
 </a>
 
+## Current Distro
+<p align="center">
+  <img src="./assets/cachyos-terminal.gif" width="840" alt="Terminal animado rodando fastfetch no CachyOS" />
+</p>
+
 
 ## Stacks
 
@@ -19,9 +24,6 @@
 
 ## Databases
 ![Skill Icons](https://skills.syvixor.com/api/icons?i=mysql,sqlite&perline=12&radius=40)
-
-## Distro
-![Skill Icons](https://skills.syvixor.com/api/icons?i=cachyos,linuxmint&perline=12&radius=40)
 
 ## Tools & Infra
 ![Skills](https://skills.syvixor.com/api/icons?perline=15&i=docker,bruno,git,claudecode,powershell)
